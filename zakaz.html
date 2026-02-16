@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/projecd/zakaz/zakaz.css">
+    <title>zakaz</title>
+</head>
+
+<body>
+    <section class="order-section">
+        <div class="order-box">
+
+            <h2>Buyurtma <span>berish</span></h2>
+            <p class="order-sub">Ma’lumotlaringizni kiriting va tasdiqlang</p>
+
+            <div class="order-form">
+                <input required id="name" type="text" placeholder="Ismingiz">
+                <input required id="phone" type="tel" placeholder="Telefon raqam">
+            </div>
+
+            <div class="order-box-bixc">
+                <h3>🛒 Savatcha</h3>
+
+                <div id="orderList"></div>
+            </div>
+
+
+            <div class="order-actions">
+                <button class="btn-clear" onclick="clearCart()">🗑 Tozalash</button>
+                <button class="btn-send" onclick="sendOrder()">📦 Buyurtma berish</button>
+                <a href="/projecd/header/maxsulod/maxsulod.html">
+                    <button>orqaga</button>
+    
+                </a>
+    
+            </div>
+        </div>
+
+
+        </div>
+    </section>
+
+</body>
+
+<script src="/projecd/zakaz/zakaz.js"></script>
+
+</html>

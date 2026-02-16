@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/projecd/header/negabiz/negabiz.css">
+  <title>negabiz</title>
+</head>
+
+<body>
+
+
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <img src="logo.png" alt="Logo">
+        <span id="siteName">Halol Go‘sht</span>
+      </div>
+
+      <nav class="nav">
+        <div class="nav-href">
+          <a href="/projecd/header/header.html" data-key="home">Bosh sahifa</a>
+          <a href="/projecd/header/maxsulod/maxsulod.html" data-key="products">Mahsulotlar</a>
+          <a href="/projecd/header/negabiz/negabiz.html" data-key="why">Nega biz ?</a>
+        </div>
+
+
+        <!-- Language Select -->
+        <a href="/projecd/zakaz/zakaz.html" class="btn" data-key="order">Buyurtma</a>
+
+        <select id="langSelect" onchange="setLang(this.value)">
+          <option value="uz">UZ</option>
+          <option value="ru">RU</option>
+          <option value="en">EN</option>
+        </select>
+      </nav>
+
+      <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    </div>
+  </header>
+
+
+  <section class="why-us">
+    <div class="why-header">
+      <h2 data-key="whyTitle">
+        Nega aynan <span>bizni</span> tanlashadi?
+      </h2>
+      <p class="why-sub" data-key="whySub">
+        Biz bilan ishlash — ishonch, sifat va tezlik degani.
+      </p>
+    </div>
+
+    <div class="why-box">
+
+      <div class="why-card">
+        <span class="icon">⭐</span>
+        <h3 data-key="whyCard1Title">Sifatli mahsulot</h3>
+        <p data-key="whyCard1Text">
+          Har bir mahsulot <b>qat’iy nazoratdan</b> o‘tadi va
+          <span class="mark">kafolat</span> bilan topshiriladi.
+        </p>
+      </div>
+
+      <div class="why-card">
+        <span class="icon">🚚</span>
+        <h3 data-key="whyCard2Title">Tez yetkazish</h3>
+        <p data-key="whyCard2Text">
+          Buyurtmalar <b>24 soat ichida</b> yetkaziladi,
+          kechikishlarsiz.
+        </p>
+      </div>
+
+      <div class="why-card">
+        <span class="icon">💬</span>
+        <h3 data-key="whyCard3Title">Doimiy aloqa</h3>
+        <p data-key="whyCard3Text">
+          Operatorlarimiz <span class="mark">24/7</span> siz bilan
+          bog‘lanib turadi.
+        </p>
+      </div>
+
+      <div class="why-card">
+        <span class="icon">💰</span>
+        <h3 data-key="whyCard4Title">Qulay narx</h3>
+        <p data-key="whyCard4Text">
+          Eng yaxshi sifat — <b>eng halol Go‘sht</b>.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <section class="why-premium">
+    <div class="why-container">
+
+      <div class="why-img fade">
+        <img src="/image/vodei.avif" alt="Halol go‘sht">
+        <div class="badge" data-key="realname1">8+ yil tajriba</div>
+        <div class="video-icon">▶</div>
+      </div>
+
+      <div class="why-text fade">
+        <span class="label" data-key="realname2">NEGA BIZ</span>
+        <h2 data-key="realname3">
+          Ishonchli va <span>halol mahsulot</span>
+        </h2>
+
+        <p data-key="realname4">
+          Bizning mahsulotlarimiz qat’iy nazoratdan o‘tadi.
+          Har bir buyurtma <strong>halol</strong>,
+          <strong>toza</strong> va <strong>o‘z vaqtida</strong> yetkaziladi.
+        </p>
+
+        <div class="stats">
+          <div class="stat-item">
+            <p data-key="realname5">Buyurtma</p>
+            <h3>1000+</h3>
+          </div>
+          <div class="stat-item">
+            <p data-key="realname6">Mijozlar</p>
+            <h3>500+</h3>
+          </div>
+          <div class="stat-item">
+            <p data-key="realname7">Shaharlar</p>
+            <h3>10+</h3>
+          </div>
+        </div>
+
+        <div class="testimonials">
+          <div class="testimonial fade">
+            <p data-key="realname8">“Go‘sht juda sifatli, tez yetkazildi!”</p>
+            <span data-key="realname9">- Ali, Toshkent +998937777777</span>
+          </div>
+
+          <div class="testimonial fade">
+            <p data-key="realname10">“Har doim halol mahsulot, ishonaman.”</p>
+            <span data-key="realname11">- Diyor, Samarqand +998954444444</span>
+          </div>
+        </div>
+
+        <hr>
+      </div>
+
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer-container">
+
+      <div class="footer-box">
+        <h3 data-key="f1">Halol Go‘sht</h3>
+        <p data-key="f2">Sifatli va halol mahsulotlar. Tezkor yetkazib berish 🚚</p>
+      </div>
+
+      <div class="footer-box">
+        <h4 data-key="f3">Menyu</h4>
+        <a href="#" data-key="f4">Bosh sahifa</a>
+        <a href="#" data-key="f5">Mahsulotlar</a>
+        <a href="zakaz.html" data-key="f6">Buyurtma</a>
+      </div>
+
+      <div class="footer-box">
+        <h4 data-key="f7">Aloqa</h4>
+        <p data-key="f8">📞 +998 90 827 82 88</p>
+        <p data-key="f9">📍 Toshkent</p>
+        <p data-key="f10">📩 Telegram: @masterbek</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom" data-key="f11">
+      © 2026 Halol Go‘sht | Barcha huquqlar himoyalangan
+    </div>
+  </footer>
+
+  <script>
+
+    function setLang(lang) {
+      document.querySelectorAll("[data-key]").forEach(el => {
+        const key = el.getAttribute("data-key");
+        if (text[lang] && text[lang][key]) {
+          el.innerHTML = text[lang][key];
+        }
+      });
+    }
+
+    function changeLang(lang) {
+      localStorage.setItem("siteLang", lang);
+      setLang(lang);
+    }
+
+    const text = {
+
+      uz: {
+        whyTitle: "Nega aynan <span>bizni</span> tanlashadi?",
+        whySub: "Biz bilan ishlash — ishonch, sifat va tezlik degani.",
+
+        whyCard1Title: "Sifatli mahsulot",
+        whyCard1Text: "Har bir mahsulot <b>qat’iy nazoratdan</b> o‘tadi va <span class='mark'>kafolat</span> bilan topshiriladi.",
+
+        whyCard2Title: "Tez yetkazish",
+        whyCard2Text: "Buyurtmalar <b>24 soat ichida</b> yetkaziladi, kechikishlarsiz.",
+
+        whyCard3Title: "Doimiy aloqa",
+        whyCard3Text: "Operatorlarimiz <span class='mark'>24/7</span> siz bilan bog‘lanib turadi.",
+
+        whyCard4Title: "Qulay narx",
+        whyCard4Text: "Eng yaxshi sifat — <b>eng halol Go‘sht</b>."
+      },
+
+      ru: {
+        whyTitle: "Почему выбирают <span>именно нас</span>?",
+        whySub: "Работать с нами — значит доверие, качество и скорость.",
+
+        whyCard1Title: "Качественная продукция",
+        whyCard1Text: "Каждый продукт проходит <b>строгий контроль</b> и поставляется с <span class='mark'>гарантией</span>.",
+
+        whyCard2Title: "Быстрая доставка",
+        whyCard2Text: "Заказы доставляются <b>в течение 24 часов</b> без задержек.",
+
+        whyCard3Title: "Постоянная связь",
+        whyCard3Text: "Наши операторы на связи <span class='mark'>24/7</span>.",
+
+        whyCard4Title: "Доступная цена",
+        whyCard4Text: "Лучшее качество — <b>честное мясо</b>."
+      },
+
+      en: {
+        whyTitle: "Why choose <span>us</span>?",
+        whySub: "Working with us means trust, quality, and speed.",
+
+        whyCard1Title: "High Quality Products",
+        whyCard1Text: "Every product passes <b>strict quality control</b> and is delivered with a <span class='mark'>guarantee</span>.",
+
+        whyCard2Title: "Fast Delivery",
+        whyCard2Text: "Orders are delivered <b>within 24 hours</b> without delays.",
+
+        whyCard3Title: "24/7 Support",
+        whyCard3Text: "Our operators stay connected with you <span class='mark'>24/7</span>.",
+
+        whyCard4Title: "Affordable Prices",
+        whyCard4Text: "Best quality — <b>honest meat</b>."
+      }
+
+    };
+
+  </script>
+
+
+
+</body>
+<script src="/projecd/header/negabiz/negabiz.js"></script>
+<script src="/projecd/header/negabiz/negabiz2.js"></script>
+
+</html>

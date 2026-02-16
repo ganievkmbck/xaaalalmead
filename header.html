@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/projecd/header/header.css">
+    <title> header</title>
+</head>
+<div id="loader">
+    <div class="spinner"></div>
+    <p>Yuklanmoqda...</p>
+</div>
+
+<body>
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="/image/IMG_4564.JPG" alt="Logo">
+                <span id="siteName">Halol Go‘sht</span>
+            </div>
+
+            <nav class="nav">
+                <div class="nav-href">
+                    <a href="#" data-key="home">Bosh sahifa</a>
+                    <a href="/projecd/header/maxsulod/maxsulod.html" data-key="products">Mahsulotlar</a>
+                    <a href="/projecd/header/negabiz/negabiz.html" data-key="why">Nega biz ?</a>
+                </div>
+
+                <a href="/projecd/zakaz/zakaz.html" class="btn" data-key="order">Buyurtma</a>
+
+                <select id="langSelect" onchange="setLang(this.value)">
+                    <option value="uz">UZ</option>
+                    <option value="ru">RU</option>
+                    <option value="en">EN</option>
+                </select>
+            </nav>
+
+            <div class="menu-btn" onclick="toggleMenu()">☰</div>
+        </div>
+    </header>
+
+    <footer class="footer">
+        <div class="footer-container">
+    
+            <div class="footer-box">
+                <h3 data-key="f1">Halol Go‘sht</h3>
+                <p data-key="f2">Sifatli va halol mahsulotlar. Tezkor yetkazib berish 🚚</p>
+            </div>
+    
+            <div class="footer-box">
+                <h4 data-key="f3">Menyu</h4>
+                <a href="#" data-key="f4">Bosh sahifa</a>
+                <a href="#" data-key="f5">Mahsulotlar</a>
+                <a href="zakaz.html" data-key="f6">Buyurtma</a>
+            </div>
+    
+            <div class="footer-box">
+                <h4 data-key="f7">Aloqa</h4>
+                <p data-key="f8">📞 +998 90 827 82 88</p>
+                <p data-key="f9">📍 Toshkent</p>
+                <p data-key="f10">📩 Telegram: @masterbek</p>
+            </div>
+    
+        </div>
+    
+        <div class="footer-bottom" data-key="f11">
+            © 2026 Halol Go‘sht | Barcha huquqlar himoyalangan
+        </div>
+    </footer>
+    
+
+
+</body>
+<script src="/projecd/header/header.js"></script>
+
+</html>

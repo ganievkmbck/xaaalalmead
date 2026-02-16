@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/projecd/header/maxsulod/maxsulod.css">
+    <title>maxsulod</title>
+</head>
+
+<body>
+
+
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="logo.png" alt="Logo">
+                <span id="siteName">Halol Go‘sht</span>
+            </div>
+
+            <nav class="nav" id="mainNav">
+                <div class="nav-href">
+                    <a href="/projecd/header/header.html" data-key="home">Bosh sahifa</a>
+                    <a href="/projecd/header/maxsulod/maxsulod.html" data-key="products">Mahsulotlar</a>
+                    <a href="/projecd/header/negabiz/negabiz.html" data-key="why">Nega biz ?</a>
+                </div>
+
+                <div class="cart-icon" onclick="location.href='/projecd/zakaz/zakaz.html'">
+                    🛒 <span id="cartCount">0</span>
+                </div>
+
+                <a href="/projecd/zakaz/zakaz.html" class="btn" data-key="order">Buyurtma</a>
+
+                <select id="langSelect" onchange="setLang(this.value)">
+                    <option value="uz">UZ</option>
+                    <option value="ru">RU</option>
+                    <option value="en">EN</option>
+                </select>
+            </nav>
+
+            <div class="menu-btn" onclick="toggleMenu()">☰</div>
+        </div>
+    </header>
+
+    <section class="products" id="products">
+        <div class="products-header fade">
+            <h2 data-key="productsTitle">Bizning <span>mahsulotlar</span></h2>
+            <p data-key="productsDesc">Halol, sifatli va ishonchli mahsulotlar</p>
+        </div>
+        <div class="search-box">
+            <input type="text" id="productSearch" placeholder="Mahsulotni qidirish...">
+        </div>
+
+        <div class="product-container">
+        </div>
+
+        <!-- card pages  -->
+
+        <div class="products-grid">
+            <!-- slays  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product001">Slays</h3>
+                <p>65 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Slays',65000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- boyin  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product002">Bo‘yin </h3>
+                <p>67 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn002" class="add-btn" onclick="addToCart(this,'Bo‘yin ',67000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- shapog  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product003">Shapog‘ </h3>
+                <p>58 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Shapog‘ ',58000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- yuz qismi   -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product004">Yuz qismi </h3>
+                <p>61 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Yuz qismi ',61000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- til  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product005">Til </h3>
+                <p> 55 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Til ',55000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Bon file  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product006"> Bon file</h3>
+                <p>115 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,' Bon file',115000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Ichki son  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product007"> Ichki son</h3>
+                <p>75 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,' Ichki son',75000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Yablochko  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product008">Yablochko</h3>
+                <p>72 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Yablochko',72000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Tashqi son  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product009">Tashqi son</h3>
+                <p>69 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Tashqi son',69000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Son tepa qismi  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product010">Son tepa qismi</h3>
+                <p>69 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Son tepa qismi',69000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Kontr file  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product011">Kontr file </h3>
+                <p>85 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Kontr file ',85000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Kachalka   -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product012">Kachalka </h3>
+                <p>66 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'SlaKachalka ',66000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Ko‘krak  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product013">Ko‘krak </h3>
+                <p>66 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Ko‘krak ',66000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Sarpanja   -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product014">Sarpanja </h3>
+                <p>74 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Sarpanja ',74000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Qo‘l  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product015">Qo‘l</h3>
+                <p>68 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Qo‘l',68000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Trimming   -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product016">Trimming </h3>
+                <p>59 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Trimming ',59000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Ribay  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product017">Ribay </h3>
+                <p>71 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Ribay ',71000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Qovurg‘a  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product018">Qovurg‘a </h3>
+                <p>67 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Qovurg‘a ',67000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Qo‘l son  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product019">Qo‘l son</h3>
+                <p>69 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Qo‘l son',69000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- \Butun son  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product020"> Butun son</h3>
+                <p>70 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Butun son',70000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- Til (Braziliya)  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product021">Til (Braziliya)</h3>
+                <p>57 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'Til (Braziliya)',57000)">
+                    Savatchaga
+                </button>
+            </div>
+            <!-- O‘rdak go‘shti  -->
+            <div class="product-card">
+                <img src="/image/mead.jfif" alt="image" class="product-img">
+
+                <h3 data-key="product022">O‘rdak go‘shti</h3>
+                <p>52 000 so‘m / kg</p>
+                <div class="qty-box">
+                    <button onclick="changeQty(this,-1)">−</button>
+                    <input type="number" class="qty-input" value="1" min="1">
+                    <button onclick="changeQty(this,1)">+</button>
+                    <span class="kg">kg</span>
+                </div>
+
+                <button data-key="btn001" class="add-btn" onclick="addToCart(this,'O‘rdak go‘shti',52000)">
+                    Savatchaga
+                </button>
+            </div>
+
+            <!-- fooder  -->
+
+
+        </div>
+    </section>
+
+   
+    <footer class="footer">
+        <div class="footer-container">
+    
+            <div class="footer-box">
+                <h3 data-key="f1">Halol Go‘sht</h3>
+                <p data-key="f2">Sifatli va halol mahsulotlar. Tezkor yetkazib berish 🚚</p>
+            </div>
+    
+            <div class="footer-box">
+                <h4 data-key="f3">Menyu</h4>
+                <a href="#" data-key="f4">Bosh sahifa</a>
+                <a href="#" data-key="f5">Mahsulotlar</a>
+                <a href="zakaz.html" data-key="f6">Buyurtma</a>
+            </div>
+    
+            <div class="footer-box">
+                <h4 data-key="f7">Aloqa</h4>
+                <p data-key="f8">📞 +998 90 827 82 88</p>
+                <p data-key="f9">📍 Toshkent</p>
+                <p data-key="f10">📩 Telegram: @masterbek</p>
+            </div>
+    
+        </div>
+    
+        <div class="footer-bottom" data-key="f11">
+            © 2026 Halol Go‘sht | Barcha huquqlar himoyalangan
+        </div>
+    </footer>
+    <a href="tel:+998997666666" class="call-btn">📞</a>
+
+    <style>
+        .call-btn {
+            position: fixed;
+            right: 20px;
+            bottom: 90px;
+            width: 56px;
+            height: 56px;
+            background-color: rgb(251, 255, 0);
+            color: white;
+            font-size: 26px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            z-index: 999;
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);
+            }
+
+            50% {
+                transform: scale(1.1);
+                box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+            }
+
+            100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 0 rgba(37, 211, 102, 0);
+            }
+        }
+
+        .call-btn:hover {
+            transform: scale(1.2);
+        }
+    </style>
+</body>
+<script src="/projecd/header/maxsulod/maxsulod.js"></script>
+
+</html>
